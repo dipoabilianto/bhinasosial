@@ -13,7 +13,12 @@ return new class extends Migration
             $table->bigInteger('department_id')->unsigned()->nullable()->after('grade_level_id');
         });
 
-        DB::statement('UPDATE school_classes sc JOIN competency_skills cs ON cs.id = sc.competency_skill_id SET sc.department_id = cs.department_id');
+        // Portable (MySQL & SQLite): set department_id from the related competency_skill.
+        DB::table('school_classes')
+            ->whereNotNull('competency_skill_id')
+            ->update([
+                'department_id' => DB::raw('(SELECT department_id FROM competency_skills WHERE competency_skills.id = school_classes.competency_skill_id)'),
+            ]);
 
         DB::statement('UPDATE school_classes SET department_id = (SELECT id FROM departments LIMIT 1) WHERE department_id IS NULL');
 

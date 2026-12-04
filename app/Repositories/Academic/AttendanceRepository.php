@@ -7,8 +7,8 @@ namespace App\Repositories\Academic;
 use App\Models\Academic\Attendance;
 use App\Repositories\BaseRepository;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Pagination\LengthAwarePaginator;
-use Illuminate\Support\Collection;
 
 class AttendanceRepository extends BaseRepository
 {
