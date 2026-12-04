@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 500" width="1920" height="500">
+  <defs>
+    <radialGradient id="tree1" cx="0.5" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#166534"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </radialGradient>
+    <radialGradient id="tree2" cx="0.5" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </radialGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tree 1 - left big -->
+  <rect x="68" y="280" width="14" height="120" fill="url(#trunk)"/>
+  <ellipse cx="75" cy="250" rx="60" ry="70" fill="url(#tree1)"/>
+  <ellipse cx="55" cy="270" rx="35" ry="40" fill="url(#tree2)"/>
+  <ellipse cx="95" cy="265" rx="30" ry="35" fill="url(#tree2)"/>
+
+  <!-- Tree 2 - left small -->
+  <rect x="218" y="320" width="10" height="80" fill="url(#trunk)"/>
+  <ellipse cx="223" cy="300" rx="40" ry="50" fill="url(#tree2)"/>
+  <ellipse cx="208" cy="315" rx="25" ry="30" fill="url(#tree1)"/>
+
+  <!-- Tree 3 - center right -->
+  <rect x="458" y="290" width="12" height="110" fill="url(#trunk)"/>
+  <ellipse cx="464" cy="260" rx="55" ry="65" fill="url(#tree1)"/>
+  <ellipse cx="490" cy="275" rx="30" ry="35" fill="url(#tree2)"/>
+  <ellipse cx="440" cy="280" rx="28" ry="32" fill="url(#tree2)"/>
+
+  <!-- Tree 4 -->
+  <rect x="1418" y="300" width="12" height="100" fill="url(#trunk)"/>
+  <ellipse cx="1424" cy="270" rx="50" ry="60" fill="url(#tree2)"/>
+  <ellipse cx="1400" cy="285" rx="28" ry="32" fill="url(#tree1)"/>
+  <ellipse cx="1448" cy="280" rx="25" ry="30" fill="url(#tree1)"/>
+
+  <!-- Tree 5 - far right -->
+  <rect x="1718" y="320" width="10" height="80" fill="url(#trunk)"/>
+  <ellipse cx="1723" cy="295" rx="45" ry="55" fill="url(#tree1)"/>
+  <ellipse cx="1750" cy="305" rx="25" ry="30" fill="url(#tree2)"/>
+
+  <!-- Tree 6 - far left -->
+  <rect x="1818" y="330" width="8" height="70" fill="url(#trunk)"/>
+  <ellipse cx="1822" cy="310" rx="35" ry="45" fill="url(#tree2)"/>
+
+  <!-- Palm/tropical tree right -->
+  <path d="M1560,500 Q1565,400 1575,320" stroke="#78350f" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="1575" cy="310" rx="30" ry="8" fill="#15803d" transform="rotate(-15,1575,310)"/>
+  <ellipse cx="1560" cy="315" rx="25" ry="7" fill="#16a34a" transform="rotate(10,1560,315)"/>
+  <ellipse cx="1590" cy="315" rx="22" ry="6" fill="#15803d" transform="rotate(-35,1590,315)"/>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 400" width="1920" height="400">
+  <defs>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="50%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <radialGradient id="flower1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="60%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </radialGradient>
+    <radialGradient id="flower2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="60%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main grass -->
+  <rect width="1920" height="400" fill="url(#grass)"/>
+
+  <!-- Grass blade clusters -->
+  <g fill="#15803d" opacity="0.6">
+    <path d="M50,400 Q55,340 60,400"/>
+    <path d="M80,400 Q85,330 90,400"/>
+    <path d="M150,400 Q155,350 160,400"/>
+    <path d="M200,400 Q205,320 210,400"/>
+    <path d="M280,400 Q285,345 290,400"/>
+    <path d="M350,400 Q355,335 360,400"/>
+    <path d="M420,400 Q425,350 430,400"/>
+    <path d="M500,400 Q505,325 510,400"/>
+    <path d="M580,400 Q585,340 590,400"/>
+    <path d="M650,400 Q655,330 660,400"/>
+    <path d="M720,400 Q725,345 730,400"/>
+    <path d="M800,400 Q805,335 810,400"/>
+    <path d="M880,400 Q885,320 890,400"/>
+    <path d="M950,400 Q955,350 960,400"/>
+    <path d="M1020,400 Q1025,340 1030,400"/>
+    <path d="M1100,400 Q1105,330 1110,400"/>
+    <path d="M1180,400 Q1185,345 1190,400"/>
+    <path d="M1250,400 Q1255,335 1260,400"/>
+    <path d="M1320,400 Q1325,325 1330,400"/>
+    <path d="M1400,400 Q1405,340 1410,400"/>
+    <path d="M1480,400 Q1485,330 1490,400"/>
+    <path d="M1550,400 Q1555,350 1560,400"/>
+    <path d="M1620,400 Q1625,335 1630,400"/>
+    <path d="M1700,400 Q1705,320 1710,400"/>
+    <path d="M1780,400 Q1785,345 1790,400"/>
+    <path d="M1850,400 Q1855,330 1860,400"/>
+  </g>
+
+  <!-- Bush clusters -->
+  <g opacity="0.8">
+    <ellipse cx="100" cy="370" rx="60" ry="30" fill="#166534"/>
+    <ellipse cx="140" cy="365" rx="45" ry="25" fill="#15803d"/>
+    <ellipse cx="320" cy="375" rx="55" ry="28" fill="#166534"/>
+    <ellipse cx="360" cy="370" rx="40" ry="22" fill="#15803d"/>
+    <ellipse cx="550" cy="368" rx="65" ry="32" fill="#166534"/>
+    <ellipse cx="600" cy="363" rx="50" ry="27" fill="#15803d"/>
+    <ellipse cx="780" cy="372" rx="55" ry="30" fill="#166534"/>
+    <ellipse cx="820" cy="367" rx="42" ry="24" fill="#15803d"/>
+    <ellipse cx="1000" cy="370" rx="60" ry="28" fill="#166534"/>
+    <ellipse cx="1050" cy="365" rx="45" ry="25" fill="#15803d"/>
+    <ellipse cx="1250" cy="375" rx="50" ry="28" fill="#166534"/>
+    <ellipse cx="1290" cy="370" rx="40" ry="22" fill="#15803d"/>
+    <ellipse cx="1500" cy="368" rx="55" ry="30" fill="#166534"/>
+    <ellipse cx="1540" cy="363" rx="48" ry="26" fill="#15803d"/>
+    <ellipse cx="1750" cy="372" rx="60" ry="30" fill="#166534"/>
+    <ellipse cx="1800" cy="367" rx="50" ry="26" fill="#15803d"/>
+  </g>
+
+  <!-- Flowers -->
+  <circle cx="180" cy="355" r="4" fill="url(#flower1)"/>
+  <circle cx="185" cy="350" r="3" fill="url(#flower1)"/>
+  <circle cx="420" cy="358" r="4" fill="url(#flower2)"/>
+  <circle cx="425" cy="353" r="3" fill="url(#flower2)"/>
+  <circle cx="680" cy="352" r="4" fill="url(#flower1)"/>
+  <circle cx="900" cy="356" r="3" fill="url(#flower2)"/>
+  <circle cx="1400" cy="354" r="4" fill="url(#flower1)"/>
+  <circle cx="1650" cy="358" r="3" fill="url(#flower2)"/>
+</svg>

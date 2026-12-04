@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="column" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground -->
+  <rect x="0" y="390" width="600" height="60" fill="#15803d" rx="0"/>
+
+  <!-- Main building body -->
+  <rect x="120" y="160" width="360" height="230" fill="url(#wall)" rx="0"/>
+
+  <!-- Roof -->
+  <polygon points="100,160 300,60 500,160" fill="url(#roof)"/>
+  <rect x="100" y="150" width="400" height="15" fill="#7f1d1d"/>
+
+  <!-- Dome / tower -->
+  <rect x="260" y="60" width="80" height="100" fill="url(#dome)"/>
+  <path d="M260,60 Q300,10 340,60" fill="#1e3a8a"/>
+
+  <!-- Clock on dome -->
+  <circle cx="300" cy="100" r="15" fill="#fef08a" stroke="#d97706" stroke-width="2"/>
+  <line x1="300" y1="100" x2="300" y2="92" stroke="#92400e" stroke-width="2"/>
+  <line x1="300" y1="100" x2="307" y2="100" stroke="#92400e" stroke-width="2"/>
+
+  <!-- Columns -->
+  <rect x="145" y="220" width="25" height="170" fill="url(#column)" rx="2"/>
+  <rect x="210" y="220" width="25" height="170" fill="url(#column)" rx="2"/>
+  <rect x="365" y="220" width="25" height="170" fill="url(#column)" rx="2"/>
+  <rect x="430" y="220" width="25" height="170" fill="url(#column)" rx="2"/>
+
+  <!-- Entrance -->
+  <rect x="250" y="300" width="100" height="90" fill="#1e293b" rx="5"/>
+  <path d="M255,300 Q300,280 345,300" fill="#0f172a"/>
+
+  <!-- Door -->
+  <rect x="270" y="310" width="60" height="80" fill="#3b82f6" rx="3"/>
+  <rect x="275" y="315" width="50" height="35" fill="url(#glass)" rx="2"/>
+  <circle cx="320" cy="350" r="3" fill="#fbbf24"/>
+
+  <!-- Windows -->
+  <rect x="150" y="240" width="50" height="40" fill="url(#glass)" rx="2" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="155" y="245" width="18" height="30" fill="#bfdbfe" opacity="0.5"/>
+  <rect x="178" y="245" width="18" height="30" fill="#bfdbfe" opacity="0.5"/>
+
+  <rect x="385" y="240" width="50" height="40" fill="url(#glass)" rx="2" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="390" y="245" width="18" height="30" fill="#bfdbfe" opacity="0.5"/>
+  <rect x="413" y="245" width="18" height="30" fill="#bfdbfe" opacity="0.5"/>
+
+  <!-- Upper windows -->
+  <rect x="170" y="185" width="35" height="30" fill="url(#glass)" rx="2"/>
+  <rect x="395" y="185" width="35" height="30" fill="url(#glass)" rx="2"/>
+
+  <!-- Banner sign -->
+  <rect x="240" y="168" width="120" height="25" fill="#2563eb" rx="3"/>
+  <text x="300" y="186" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="Arial, sans-serif">SMK BHINA SOSIAL</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <filter id="cloudBlur">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+    <radialGradient id="cloud" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#cloudBlur)">
+    <ellipse cx="300" cy="200" rx="200" ry="60" fill="url(#cloud)"/>
+    <ellipse cx="500" cy="180" rx="150" ry="50" fill="url(#cloud)"/>
+    <ellipse cx="900" cy="250" rx="250" ry="70" fill="url(#cloud)"/>
+    <ellipse cx="1100" cy="220" rx="180" ry="55" fill="url(#cloud)"/>
+    <ellipse cx="1400" cy="160" rx="220" ry="65" fill="url(#cloud)"/>
+    <ellipse cx="1600" cy="280" rx="160" ry="45" fill="url(#cloud)"/>
+    <ellipse cx="1800" cy="200" rx="190" ry="50" fill="url(#cloud)"/>
+    <ellipse cx="200" cy="400" rx="140" ry="40" fill="url(#cloud)"/>
+    <ellipse cx="700" cy="350" rx="170" ry="48" fill="url(#cloud)"/>
+    <ellipse cx="1500" cy="380" rx="200" ry="55" fill="url(#cloud)"/>
+  </g>
+</svg>

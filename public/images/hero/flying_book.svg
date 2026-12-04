@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Right wing page -->
+  <g transform="rotate(-8, 40, 40)">
+    <!-- Cover bottom -->
+    <path d="M15,55 Q15,25 40,20 Q65,25 65,55 Q65,60 40,58 Q15,60 15,55" fill="url(#cover)" stroke="#1e40af" stroke-width="1"/>
+
+    <!-- Pages right side -->
+    <path d="M40,20 Q65,25 65,55 Q65,60 40,58" fill="url(#page)" opacity="0.9"/>
+    <path d="M40,22 Q63,27 63,54 Q63,58 40,56" fill="url(#page2)" opacity="0.8"/>
+    <path d="M40,24 Q61,29 61,53 Q61,57 40,55" fill="url(#page)" opacity="0.7"/>
+
+    <!-- Pages left side -->
+    <path d="M40,20 Q15,25 15,55 Q15,60 40,58" fill="url(#page)" opacity="0.6"/>
+    <path d="M40,22 Q17,27 17,54 Q17,58 40,56" fill="url(#page2)" opacity="0.5"/>
+    <path d="M40,24 Q19,29 19,53 Q19,57 40,55" fill="url(#page)" opacity="0.4"/>
+
+    <!-- Spine -->
+    <line x1="40" y1="20" x2="40" y2="58" stroke="#1e40af" stroke-width="2"/>
+
+    <!-- Book lines right -->
+    <line x1="46" y1="32" x2="60" y2="34" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
+    <line x1="46" y1="37" x2="58" y2="39" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
+    <line x1="46" y1="42" x2="56" y2="43" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
+    <line x1="46" y1="47" x2="53" y2="48" stroke="#94a3b8" stroke-width="1" opacity="0.6"/>
+
+    <!-- Book lines left -->
+    <line x1="34" y1="32" x2="20" y2="34" stroke="#94a3b8" stroke-width="1" opacity="0.5"/>
+    <line x1="34" y1="37" x2="22" y2="39" stroke="#94a3b8" stroke-width="1" opacity="0.5"/>
+    <line x1="34" y1="42" x2="24" y2="43" stroke="#94a3b8" stroke-width="1" opacity="0.5"/>
+
+    <!-- Bookmark ribbon -->
+    <path d="M40,55 L38,68 L40,66 L42,68 L40,55" fill="#ef4444"/>
+  </g>
+
+  <!-- Floating arc lines (motion trails) -->
+  <path d="M10,50 Q20,45 25,48" stroke="#93c5fd" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M8,55 Q18,50 24,53" stroke="#93c5fd" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M70,35 Q62,30 58,33" stroke="#93c5fd" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M72,30 Q64,25 59,28" stroke="#93c5fd" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Sparkle dots -->
+  <circle cx="5" cy="30" r="1.5" fill="#fbbf24" opacity="0.8"/>
+  <circle cx="72" cy="15" r="2" fill="#fbbf24" opacity="0.7"/>
+  <circle cx="18" cy="10" r="1" fill="#fbbf24" opacity="0.6"/>
+  <circle cx="75" cy="50" r="1.5" fill="#fbbf24" opacity="0.5"/>
+</svg>

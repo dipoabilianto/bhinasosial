@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 200" width="100" height="200">
+  <defs>
+    <linearGradient id="skinG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fce4c8"/>
+      <stop offset="100%" stop-color="#f5d0a8"/>
+    </linearGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="hairG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0d0d1a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="50" cy="195" rx="28" ry="5" fill="#000" opacity="0.15"/>
+
+  <!-- Legs -->
+  <rect x="38" y="155" width="9" height="35" fill="#fce4c8" rx="3"/>
+  <rect x="53" y="155" width="9" height="35" fill="#fce4c8" rx="3"/>
+
+  <!-- Shoes -->
+  <ellipse cx="42" cy="190" rx="8" ry="5" fill="#fef08a"/>
+  <ellipse cx="58" cy="190" rx="8" ry="5" fill="#fef08a"/>
+
+  <!-- Skirt -->
+  <path d="M32,140 L28,158 L72,158 L68,140 Z" fill="url(#skirt)"/>
+  <path d="M28,158 Q50,162 72,158" fill="#1e3a8a"/>
+
+  <!-- Body/Shirt -->
+  <rect x="32" y="90" width="36" height="50" fill="#ffffff" rx="5"/>
+
+  <!-- Arms -->
+  <rect x="20" y="95" width="14" height="38" fill="url(#skinG)" rx="5" transform="rotate(-3,27,114)"/>
+  <rect x="66" y="95" width="14" height="38" fill="url(#skinG)" rx="5" transform="rotate(3,73,114)"/>
+
+  <!-- Hands -->
+  <circle cx="27" cy="133" r="5" fill="url(#skinG)"/>
+  <circle cx="73" cy="133" r="5" fill="url(#skinG)"/>
+
+  <!-- Neck -->
+  <rect x="43" y="82" width="14" height="12" fill="url(#skinG)" rx="3"/>
+
+  <!-- Head -->
+  <ellipse cx="50" cy="68" rx="19" ry="21" fill="url(#skinG)"/>
+
+  <!-- Hair (long) -->
+  <path d="M31,65 Q28,45 50,40 Q72,45 69,65" fill="url(#hairG)"/>
+  <path d="M31,60 Q26,80 28,105 Q30,110 34,108 Q33,95 32,75" fill="url(#hairG)"/>
+  <path d="M69,60 Q74,80 72,105 Q70,110 66,108 Q67,95 68,75" fill="url(#hairG)"/>
+  <path d="M31,55 Q28,42 50,38 Q72,42 69,55" fill="url(#hairG)"/>
+
+  <!-- Hair bun -->
+  <circle cx="50" cy="38" r="8" fill="url(#hairG)"/>
+  <ellipse cx="50" cy="36" rx="6" ry="4" fill="#1a1a2e"/>
+
+  <!-- Bangs -->
+  <path d="M35,55 Q38,48 42,53 Q46,47 50,52 Q54,47 58,53 Q62,48 65,55" fill="url(#hairG)"/>
+
+  <!-- Eyes -->
+  <ellipse cx="43" cy="68" rx="3" ry="3.5" fill="#1a1a2e"/>
+  <ellipse cx="57" cy="68" rx="3" ry="3.5" fill="#1a1a2e"/>
+
+  <!-- Eye shine -->
+  <circle cx="44" cy="66.5" r="1.2" fill="white" opacity="0.8"/>
+  <circle cx="58" cy="66.5" r="1.2" fill="white" opacity="0.8"/>
+
+  <!-- Eyebrows -->
+  <path d="M40,63 Q43,61 47,63" stroke="#1a1a2e" stroke-width="1.2" fill="none"/>
+  <path d="M53,63 Q57,61 60,63" stroke="#1a1a2e" stroke-width="1.2" fill="none"/>
+
+  <!-- Nose -->
+  <path d="M50,70 Q52,73 50,74" stroke="#d4a574" stroke-width="1" fill="none"/>
+
+  <!-- Smile -->
+  <path d="M45,78 Q50,81 55,78" stroke="#c1906e" stroke-width="1.2" fill="none"/>
+
+  <!-- Blush -->
+  <ellipse cx="40" cy="74" rx="4" ry="2" fill="#fca5a5" opacity="0.4"/>
+  <ellipse cx="60" cy="74" rx="4" ry="2" fill="#fca5a5" opacity="0.4"/>
+
+  <!-- Ears -->
+  <ellipse cx="31" cy="70" rx="3" ry="5" fill="url(#skinG)"/>
+  <ellipse cx="69" cy="70" rx="3" ry="5" fill="url(#skinG)"/>
+
+  <!-- Hairpin -->
+  <circle cx="40" cy="45" r="3" fill="#ec4899"/>
+  <circle cx="60" cy="45" r="3" fill="#ec4899"/>
+
+  <!-- Bow ribbon -->
+  <path d="M45,40 Q42,36 38,40 Q42,42 45,40" fill="#ec4899"/>
+  <path d="M55,40 Q58,36 62,40 Q58,42 55,40" fill="#ec4899"/>
+  <circle cx="50" cy="40" r="2" fill="#be185d"/>
+
+  <!-- Book in hand -->
+  <rect x="66" y="108" width="16" height="22" fill="#b91c1c" rx="2"/>
+  <rect x="66" y="108" width="3" height="22" fill="#991b1b" rx="1"/>
+  <line x1="71" y1="113" x2="80" y2="113" stroke="#fca5a5" stroke-width="1" opacity="0.5"/>
+  <line x1="71" y1="118" x2="80" y2="118" stroke="#fca5a5" stroke-width="1" opacity="0.5"/>
+  <line x1="71" y1="123" x2="78" y2="123" stroke="#fca5a5" stroke-width="1" opacity="0.5"/>
+</svg>
