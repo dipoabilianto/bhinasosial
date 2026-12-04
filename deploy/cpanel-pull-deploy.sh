@@ -18,7 +18,7 @@ cd "$APP_DIR"
 
 echo "[$(date '+%F %T')] check $BRANCH"
 
-git fetch --prune origin "$BRANCH" --quiet
+git -c pack.threads=1 -c fetch.parallelism=1 fetch --prune origin "$BRANCH" --quiet
 LOCAL=$(git rev-parse HEAD)
 REMOTE=$(git rev-parse "origin/$BRANCH")
 
@@ -40,7 +40,12 @@ git reset --hard "origin/$BRANCH"
 "$COMPOSER" install --no-dev --optimize-autoloader --no-interaction --no-scripts
 "$PHP" artisan package:discover --ansi
 "$PHP" artisan migrate --force
-"$PHP" artisan storage:link >/dev/null 2>&1 || true
+
+# storage:link via ln (exec/proc_open dimatikan di cPanel, artisan storage:link gagal)
+if [ ! -e public/storage ]; then
+    ln -s "$APP_DIR/storage/app/public" public/storage
+fi
+
 "$PHP" artisan optimize:clear
 "$PHP" artisan config:cache
 "$PHP" artisan route:cache

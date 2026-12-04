@@ -147,10 +147,11 @@ cd ~/bhinasosial-app
 /usr/local/bin/php artisan package:discover --ansi
 /usr/local/bin/php artisan migrate --force
 /usr/local/bin/php artisan db:seed --force
-/usr/local/bin/php artisan storage:link
+ln -s /home/natali877/bhinasosial-app/storage/app/public public/storage
 ```
 
 > `--no-scripts` karena `proc_open` dimatikan di cPanel. `package:discover` dijalankan manual.
+> `artisan storage:link` TIDAK dipakai karena `exec()` dimatikan — buat symlink manual dengan `ln -s`.
 
 ### 7. Document root
 
@@ -244,7 +245,7 @@ git reset --hard origin/production
 /home/natali877/.local/bin/composer install --no-dev --optimize-autoloader --no-interaction --no-scripts
 /usr/local/bin/php artisan package:discover --ansi
 /usr/local/bin/php artisan migrate --force
-/usr/local/bin/php artisan storage:link
+ln -sfn /home/natali877/bhinasosial-app/storage/app/public public/storage
 /usr/local/bin/php artisan optimize:clear
 /usr/local/bin/php artisan config:cache
 /usr/local/bin/php artisan route:cache
